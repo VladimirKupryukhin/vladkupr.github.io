@@ -29,6 +29,11 @@ const router = createRouter({
       component: () => import('../views/projects/TrickFireMotherBoard.vue'),
     },
     {
+      path: '/projects/atxpsu',
+      name: 'atx-psu',
+      component: () => import('../views/projects/ATXPSU.vue'),
+    },
+    {
       path: '/profexp',
       name: 'professional-experience',
       component: () => import('../views/ProfessionalExperience.vue'),
@@ -69,6 +74,11 @@ export const terminalPathHierarchy =
             path: "/projects/craneaerospace",
             name: "craneaerospace",
             children: []
+          },
+          {
+            path: "/projects/atxpsu",
+            name: "atx-psu",
+            children: []
           }
           
         ]
@@ -84,11 +94,11 @@ export const terminalPathHierarchy =
           }
         ]
       },
-      {
-        path: "/blog",
-        name: "blog",
-        children: []
-      }
+      // {
+      //   path: "/blog",
+      //   name: "blog",
+      //   children: []
+      // }
     ]
   }
 
