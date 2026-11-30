@@ -1,5 +1,66 @@
+<script setup lang="ts">
+import AsciiBorder from "../../components/AsciiBorder.vue"
+import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
+</script>
+
 <template>
   <div class="sw-text">
-    <h1>Crane Aerospace project page</h1>
+
+    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane1.md" breaks="false"/>
+
+    <div class="master-center">
+      <AsciiBorder>
+        <img class="image-style" src="../../assets/craneaero_heatsync.png"/>
+      </AsciiBorder>
+    </div>
+    <div class="master-center">
+      <AsciiBorder>
+        <img class="image-style" src="../../assets/craneaero_allinstalled.jpg"/>
+      </AsciiBorder>
+    </div>
+
+    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane2.md" breaks="false"/>
+
+    <div class="master-center">
+      <AsciiBorder>
+        <img class="image-style" src="../../assets/craneaero_secondaryboardrender.png"/>
+      </AsciiBorder>
+      <AsciiBorder>
+        <img class="image-style" src="../../assets/craneaero_secondaryboardreal.jpg"/>
+      </AsciiBorder>
+    </div>
+
+    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane3.md" breaks="false"/>
+
+    <div class="master-center">
+      <AsciiBorder>
+        <img class="results-image-style" src="../../assets/craneaero_results.png"/>
+      </AsciiBorder>
+    </div>
+
+    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane4.md" breaks="false"/>
+
+
+    
   </div>
 </template>
+
+<style scope>
+
+.image-style {
+    max-width: 20em;
+    height: 100%;
+    object-fit: contain;
+}
+.results-image-style {
+    max-width: 35em;
+    height: 100%;
+    object-fit: contain;
+}
+
+.gif-style {
+  max-width: 20em;
+    height: 100%;
+    object-fit: contain;
+}
+</style>
