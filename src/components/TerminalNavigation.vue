@@ -98,11 +98,11 @@ onMounted(async () =>{
     <div class="div-vertical">
         <nav>
             <CommandInput command="pwd"/>
-            <div>
+            <div class="overflow-div">
                 <RouterLink v-for="item in pwdlist" ref="routerLinkPWDList" class="navbar-master sw-text" :to="item.path">/{{ item.name }}</RouterLink>
             </div>
             <CommandInput command="ls"/>
-            <div>
+            <div class="overflow-div">
                 <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result" :to="item.path">{{ item.name }}</RouterLink>
             </div>
         </nav>
@@ -114,6 +114,15 @@ onMounted(async () =>{
 
 .ls-result{
     color: #40bde3
+}
+
+.overflow-div{
+    overflow-wrap: break-word; /* Breaks long words onto the next line if they overflow */
+    white-space: normal;       /* Ensures wrapping isn't disabled by a parent element */
+}
+
+.random-color{
+    color: hsl(random(0, 360) 30% 50%);
 }
 
 </style>

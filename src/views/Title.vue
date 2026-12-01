@@ -5,7 +5,7 @@
 <template>
     <div class="sw-text">
         <CommandInput command="whoami" class="mytitle"/>
-        <p class="mytitle">Vladimir Kupryukhin - Embedded Guy</p>
+        <p class="mytitle">Vladimir Kupryukhin</p>
     </div>
 
 </template>
@@ -13,7 +13,7 @@
 <style scoped>
 
 .mytitle {
-    font-size: 50px;
+    font-size: clamp(28px, 5vw, 50px);
 }
 
 .whoami-response{
@@ -21,4 +21,3 @@
 }
 
 </style>
-

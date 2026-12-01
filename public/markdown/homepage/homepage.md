@@ -1,3 +1,8 @@
+&nbsp;_<br/>
+/ \\<br/>
+&nbsp;| <br/>
+<span style="display: inline-block; padding-top: 10px;">Click on the folders!</span>
+
 ## Hello, I am Vlad👋
 
 This is my humble static website where I share my projects, experience, and thoughts.

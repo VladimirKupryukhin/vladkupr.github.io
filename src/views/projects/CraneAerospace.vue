@@ -10,12 +10,12 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
     <div class="master-center">
       <AsciiBorder>
-        <img class="image-style" src="../../assets/craneaero_heatsync.png"/>
+        <img class="img-general" src="/images/craneaero_heatsync.png"/>
       </AsciiBorder>
     </div>
     <div class="master-center">
       <AsciiBorder>
-        <img class="image-style" src="../../assets/craneaero_allinstalled.jpg"/>
+        <img class="img-general" src="/images/craneaero_allinstalled.jpg"/>
       </AsciiBorder>
     </div>
 
@@ -23,10 +23,10 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
     <div class="master-center">
       <AsciiBorder>
-        <img class="image-style" src="../../assets/craneaero_secondaryboardrender.png"/>
+        <img class="img-general" src="/images/craneaero_secondaryboardrender.png"/>
       </AsciiBorder>
       <AsciiBorder>
-        <img class="image-style" src="../../assets/craneaero_secondaryboardreal.jpg"/>
+        <img class="img-general" src="/images/craneaero_secondaryboardreal.jpg"/>
       </AsciiBorder>
     </div>
 
@@ -34,7 +34,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
     <div class="master-center">
       <AsciiBorder>
-        <img class="results-image-style" src="../../assets/craneaero_results.png"/>
+        <img class="img-general" src="/images/craneaero_results.png"/>
       </AsciiBorder>
     </div>
 

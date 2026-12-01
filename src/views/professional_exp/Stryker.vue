@@ -9,7 +9,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
     <GenericMarkdownRender markdownfilesource="/markdown/prof-experience/stryker/stryker.md" breaks="false"/>
     <div class="master-center">
       <AsciiBorder>
-        <img src="../../assets/lp35.png"/>
+        <img class="img-general" src="/images/lp35.png"/>
         <p class="master-center">Image from Stryker. All rights are theirs</p>
       </AsciiBorder>
     </div>

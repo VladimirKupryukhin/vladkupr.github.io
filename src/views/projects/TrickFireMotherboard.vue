@@ -8,17 +8,17 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
   <div class="sw-text">
     <div class="master-center">
       <AsciiBorder>
-        <img class="image-style" src="../../assets/motherboard.jpg"/>
+        <img class="img-general" src="/images/motherboard.jpg"/>
       </AsciiBorder>
     </div>
     <GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb1.md" breaks="false"/>
     
     <div class="master-center">
       <AsciiBorder>
-        <img class="gif-style" src="../../assets/motherboard.gif"/>
+        <img class="img-general" src="/images/motherboard.gif"/>
       </AsciiBorder>
       <AsciiBorder>
-        <img class="gif-style" src="../../assets/motherboard_motor_spin.gif"/>
+        <img class="img-general" src="/images/motherboard_motor_spin.gif"/>
       </AsciiBorder>
     </div>
     <GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb2.md" breaks="false"/>

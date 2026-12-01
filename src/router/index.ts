@@ -25,17 +25,17 @@ const router = createRouter({
     },
     {
       path: '/projects/tfrmotherboard',
-      name: 'trickfire-motherboard',
+      name: 'trickfire_motherboard',
       component: () => import('../views/projects/TrickFireMotherBoard.vue'),
     },
     {
       path: '/projects/atxpsu',
-      name: 'atx-psu',
+      name: 'atx_psu',
       component: () => import('../views/projects/ATXPSU.vue'),
     },
     {
       path: '/profexp',
-      name: 'professional-experience',
+      name: 'professional_experience',
       component: () => import('../views/ProfessionalExperience.vue'),
       children: [
       ]
@@ -67,7 +67,7 @@ export const terminalPathHierarchy =
         children: [
           {
             path: "/projects/tfrmotherboard",
-            name: "trickfire-motherboard",
+            name: "trickfire_motherboard",
             children: []
           },
           {
@@ -77,7 +77,7 @@ export const terminalPathHierarchy =
           },
           {
             path: "/projects/atxpsu",
-            name: "atx-psu",
+            name: "atx_psu",
             children: []
           }
           
@@ -85,7 +85,7 @@ export const terminalPathHierarchy =
       },
       {
         path: "/profexp",
-        name: "professional-experience",
+        name: "professional_experience",
         children: [
           {
             path: "/profexp/stryker",
