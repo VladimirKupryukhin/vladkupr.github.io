@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, nextTick, useTemplateRef } from 'vue'
+import { ref, onMounted, onUnmounted, nextTick, useTemplateRef } from 'vue'
 
 const slotWrapper = useTemplateRef<HTMLElement>('slotWrapper')
 
@@ -9,6 +9,18 @@ const pipeHeightPx = 19
 const topborderText = ref('')
 const heightBorderText = ref('')
 
+function recalcBorder(){
+    const rect = slotWrapper.value.getBoundingClientRect()
+
+    var elementWidthPx = rect.width
+    var elementHeightPx = rect.height
+
+    const dashQuantity = Math.floor(elementWidthPx / dashWidthPx)
+    topborderText.value = "+" + '-'.repeat(dashQuantity) + "+"
+
+    const pipeQuantity = Math.floor(elementHeightPx / pipeHeightPx)
+    heightBorderText.value = '|\n'.repeat(pipeQuantity)
+}
 
 onMounted(async () => {
     await nextTick()
@@ -40,6 +52,12 @@ onMounted(async () => {
     const pipeQuantity = Math.floor(elementHeightPx / pipeHeightPx)
     heightBorderText.value = '|\n'.repeat(pipeQuantity)
 })
+
+onMounted(() => window.addEventListener('resize', recalcBorder))
+onUnmounted(() => window.removeEventListener('resize', recalcBorder))
+
+
+
 </script>
 
 
@@ -49,7 +67,7 @@ onMounted(async () => {
             <pre ref="topborder">{{ topborderText }}</pre>
         </div>
 
-        <div ref="middle" class="horizontal-div">
+        <div ref="middle" class="horizontal-div master-center">
             <div class="master-center side-middle-align">
                 <pre ref="leftvertical">{{ heightBorderText }}</pre>
             </div>
@@ -79,6 +97,11 @@ onMounted(async () => {
 }
 
 .side-middle-align{
+    align-items: center;
+}
+
+.horizontal-div
+{
     align-items: center;
 }
 

@@ -8,6 +8,7 @@ import TerminalNavigation from "./components/TerminalNavigation.vue"
 <template>
   <header class=div-center-squish>
     <div class="">
+      <br/>
       <Title />
     </div>
     <div class="div-vertical">

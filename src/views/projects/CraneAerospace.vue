@@ -21,12 +21,12 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
     <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane2.md" breaks="false"/>
 
-    <div class="master-center">
+    <div class="mobile-vertical">
       <AsciiBorder>
-        <img class="img-general" src="/images/craneaero_secondaryboardrender.png"/>
+        <img class="img-general-small" src="/images/craneaero_secondaryboardrender.png"/>
       </AsciiBorder>
       <AsciiBorder>
-        <img class="img-general" src="/images/craneaero_secondaryboardreal.jpg"/>
+        <img class="img-general-small" src="/images/craneaero_secondaryboardreal.jpg"/>
       </AsciiBorder>
     </div>
 
@@ -63,4 +63,21 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
     height: 100%;
     object-fit: contain;
 }
+
+.mobile-vertical{
+  display: flex;
+  justify-content: center;
+}
+
+
+@media (max-width: 600px){
+  .mobile-vertical{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
 </style>

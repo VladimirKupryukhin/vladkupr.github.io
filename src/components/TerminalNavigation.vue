@@ -99,11 +99,11 @@ onMounted(async () =>{
         <nav>
             <CommandInput command="pwd"/>
             <div class="overflow-div">
-                <RouterLink v-for="item in pwdlist" ref="routerLinkPWDList" class="navbar-master sw-text" :to="item.path">/{{ item.name }}</RouterLink>
+                <RouterLink v-for="item in pwdlist" ref="routerLinkPWDList" class="navbar-master sw-text nav-link" :to="item.path">/{{ item.name }}</RouterLink>
             </div>
             <CommandInput command="ls"/>
             <div class="overflow-div">
-                <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result" :to="item.path">{{ item.name }}</RouterLink>
+                <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result nav-link" :to="item.path">📁{{ item.name }}<br/></RouterLink>
             </div>
         </nav>
         <RouterView/>
@@ -113,7 +113,8 @@ onMounted(async () =>{
 <style scoped>
 
 .ls-result{
-    color: #40bde3
+    color: #40bde3;
+    padding-right: 10px
 }
 
 .overflow-div{
@@ -124,6 +125,18 @@ onMounted(async () =>{
 .random-color{
     color: hsl(random(0, 360) 30% 50%);
 }
+
+.nav-link {
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    background-color: #333333;
+    cursor: pointer;
+}
+
 
 </style>
 

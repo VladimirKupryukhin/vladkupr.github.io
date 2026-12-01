@@ -111,12 +111,24 @@ p {
     object-fit: contain;
 }
 
+.img-general-small{
+    max-width: 20em;
+    height: 100%;
+    object-fit: contain;
+}
+
 @media (max-width: 1000px){
   .img-general{
     max-width: 15em;
     height: 100%;
     object-fit: contain;
   }
+
+  .img-general-small{
+    max-width: 15em;
+    height: 100%;
+    object-fit: contain;
+}
 }
 
 

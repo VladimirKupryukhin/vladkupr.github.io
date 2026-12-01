@@ -13,7 +13,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
     </div>
     <GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb1.md" breaks="false"/>
     
-    <div class="master-center">
+    <div class="mobile-vertical">
       <AsciiBorder>
         <img class="img-general" src="/images/motherboard.gif"/>
       </AsciiBorder>
@@ -38,5 +38,21 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
   max-width: 20em;
     height: 100%;
     object-fit: contain;
+}
+
+.mobile-vertical{
+    display: flex;
+    justify-content: center;
+  }
+
+
+@media (max-width: 600px){
+  .mobile-vertical{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
 }
 </style>

@@ -3,167 +3,168 @@
 import AsciiBorder from "../components/AsciiBorder.vue"
 
 interface Project {
-  title: string;
-  category: string;
-  year: string;
-  image: string;
-  description: string;
-  route?: string;
+    title: string;
+    category: string;
+    year: string;
+    image: string;
+    description: string;
+    route?: string;
 }
 
 const projects: Project[] = [
-  {
-    title: "TrickFire Motherboard",
-    category: "ELECTRONICS | PCB",
-    year: "2025",
-    image: "images/motherboard.jpg",
-    description: "Custom motherboard design and development.",
-    route: "/projects/tfrmotherboard"
-  },
-  {
-    title: "Crane Aerospace Capstone",
-    category: "ELECTRONICS | PCB",
-    year: "2024-2025",
-    image: "/images/craneaero_front.jpg",
-    description: "Capstone about air-burn-in certification feasbility",
-    route: "/projects/craneaerospace"
-  },
-  {
-    title: "Bench Power Supply from a Computer ATX PSU",
-    category: "PERSONAL",
-    year: "2026",
-    image: "/images/atxpsu.jpg",
-    description: "A fun project using a leftover ATX PSU to act as an additional bench power supply",
-    route: "/projects/atxpsu"
-  },
-  {
-    title: "Robotics Projects",
-    category: "ROBOTICS",
-    year: "2023",
-    image: "/images/robotics.jpg",
-    description: "Hardware and software development for robotics."
-  }
+    {
+        title: "Bench Power Supply from a Computer ATX PSU",
+        category: "PERSONAL",
+        year: "2026",
+        image: "/images/atxpsu.jpg",
+        description: "A fun project using a leftover ATX PSU to act as an additional bench power supply",
+        route: "/projects/atxpsu"
+    },
+    {
+        title: "TrickFire 'Motherboard' PCB",
+        category: "ELECTRONICS | PCB",
+        year: "2025",
+        image: "images/motherboard.jpg",
+        description: "A board to host a bunch of motors for the robotics team",
+        route: "/projects/tfrmotherboard"
+    },
+    {
+        title: "Crane Aerospace Capstone",
+        category: "ELECTRONICS | PCB",
+        year: "2024-2025",
+        image: "/images/craneaero_front.jpg",
+        description: "Capstone about air-burn-in certification feasbility",
+        route: "/projects/craneaerospace"
+    },
+
+    {
+        title: "Robotics Projects",
+        category: "ROBOTICS",
+        year: "2023",
+        image: "/images/robotics.jpg",
+        description: "Hardware and software development for robotics."
+    }
 ];
 
 
 </script>
 
 <template>
-  <div class="project-page">
+<div class="project-page">
     <br/>
     <div class="project-grid">
-      <RouterLink
+    <RouterLink
         v-for="project in projects"
         :key="project.title"
         :to="project.route || '#'"
         class="project">
         <div class="project-image">
-          <img :src="project.image" :alt="project.title" />
+        <img :src="project.image" :alt="project.title" />
         </div>
         
         <div class="project-info">
-          <div class="project-heading">
+        <div class="project-heading">
             <span class="project-title">{{ project.title }}</span>
             <span class="project-year">{{ project.year }}</span>
-          </div>
-
-          <div class="project-description">
-            {{ project.description }}
-          </div>
-
-          <div class="project-category">
-            [ {{ project.category }} ]
-          </div>
         </div>
-      </RouterLink>
+
+        <div class="project-description">
+            {{ project.description }}
+        </div>
+
+        <div class="project-category">
+            [ {{ project.category }} ]
+        </div>
+        </div>
+    </RouterLink>
     </div>
-  </div>
+</div>
 </template>
 
 <style scoped>
 
 .project-page {
-  width: 100%;
-  font-family: monospace;
-  color: white;
+width: 100%;
+font-family: monospace;
+color: white;
 }
 
 .page-heading {
-  display: flex;
-  justify-content: space-between;
-  color: #999;
-  border-bottom: 1px solid #444;
-  padding-bottom: 10px;
-  margin-bottom: 20px;
+display: flex;
+justify-content: space-between;
+color: #999;
+border-bottom: 1px solid #444;
+padding-bottom: 10px;
+margin-bottom: 20px;
 }
 
 .project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 20px;
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 28px 20px;
 }
 
 .project {
-  color: inherit;
-  text-decoration: none;
-  min-width: 0;
+color: inherit;
+text-decoration: none;
+min-width: 0;
 }
 
 .project-image {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  background: #171717;
+width: 100%;
+aspect-ratio: 4 / 3;
+overflow: hidden;
+background: #171717;
 }
 
 .project-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: opacity 0.2s ease;
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+transition: opacity 0.2s ease;
 }
 
 .project:hover .project-image img {
-  opacity: 0.75;
+opacity: 0.75;
 }
 
 .project-info {
-  padding-top: 10px;
+padding-top: 10px;
 }
 
 .project-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
+display: flex;
+justify-content: space-between;
+gap: 10px;
 }
 
 .project-title {
-  font-weight: bold;
+font-weight: bold;
 }
 
 .project-year {
-  color: #888;
-  flex-shrink: 0;
+color: #888;
+flex-shrink: 0;
 }
 
 .project-description {
-  color: #aaa;
-  margin-top: 5px;
-  font-size: 0.9em;
+color: #aaa;
+margin-top: 5px;
+font-size: 0.9em;
 }
 
 .project-category {
-  color: #6eaaa0;
-  margin-top: 8px;
-  font-size: 0.8em;
+color: #6eaaa0;
+margin-top: 8px;
+font-size: 0.8em;
 }
 
 @media (max-width: 600px) {
-  .project-grid {
+.project-grid {
     grid-template-columns: 1fr;
     gap: 24px;
-  }
+}
 }
 </style>
 
