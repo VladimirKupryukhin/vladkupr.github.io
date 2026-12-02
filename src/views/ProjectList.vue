@@ -58,23 +58,25 @@ const projects: Project[] = [
         :to="project.route || '#'"
         class="project">
 
-        <AsciiBorder class="">
-            <div class="project-image">
-                <img :src="project.image" :alt="project.title" />
-            </div>
-            
-            <div class="project-info">
-                <div class="project-heading">
-                    <span class="project-title">{{ project.title }}</span>
-                    <span class="project-year">{{ project.year }}</span>
+        <AsciiBorder>
+            <div class="project-card">
+                <div class="project-image">
+                    <img :src="project.image" :alt="project.title" />
                 </div>
-    
-                <div class="project-description">
-                    {{ project.description }}
-                </div>
-    
-                <div class="project-category">
-                    [ {{ project.category }} ]
+                
+                <div class="project-info">
+                    <div class="project-heading">
+                        <span class="project-title">{{ project.title }}</span>
+                        <span class="project-year">{{ project.year }}</span>
+                    </div>
+        
+                    <div class="project-description">
+                        {{ project.description }}
+                    </div>
+        
+                    <div class="project-category">
+                        [ {{ project.category }} ]
+                    </div>
                 </div>
             </div>
 
@@ -85,6 +87,12 @@ const projects: Project[] = [
 </template>
 
 <style scoped>
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
 
 .project-page {
 width: 100%;
@@ -112,6 +120,7 @@ gap: 28px 20px;
 color: inherit;
 text-decoration: none;
 min-width: 0;
+height: 100%
 }
 
 .project-image {
