@@ -11,7 +11,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
       <AsciiBorder>
         <img class="img-general-small" src="/images/lp35.png"/>
       </AsciiBorder>
-      <p class="master-center align-middle">Image from Stryker. All rights are theirs</p>
+      <p class="master-center align-middle small-text">Image from Stryker. All rights are theirs</p>
     </div>
       <GenericMarkdownRender markdownfilesource="/markdown/prof-experience/stryker/stryker_thoughts.md" breaks="false"/>
   </div>
@@ -20,6 +20,10 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 <style scoped>
 .align-middle{
   align-items: center;
+}
+
+.small-text{
+  font-size: 10px
 }
 
 </style>

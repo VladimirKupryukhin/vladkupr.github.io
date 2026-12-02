@@ -103,7 +103,7 @@ onMounted(async () =>{
             </div>
             <CommandInput command="ls"/>
             <div class="overflow-div">
-                <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result nav-link" :to="item.path">📁{{ item.name }}<br/></RouterLink>
+                <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result nav-link" :to="item.path">📁{{ item.name }}</RouterLink>
             </div>
         </nav>
         <RouterView/>
@@ -136,6 +136,16 @@ onMounted(async () =>{
     background-color: #333333;
     cursor: pointer;
 }
+
+@media (max-width: 600px) {
+    .nav-link {
+        display: block;
+        text-decoration: none;
+        transition: color 0.15s ease;
+    }
+}
+
+
 
 
 </style>

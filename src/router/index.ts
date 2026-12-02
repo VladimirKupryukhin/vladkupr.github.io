@@ -33,6 +33,11 @@ const router = createRouter({
       name: 'atx_psu',
       component: () => import('../views/projects/ATXPSU.vue'),
     },
+        {
+      path: '/projects/tfr',
+      name: 'trickfirerobotics',
+      component: () => import('../views/projects/TrickFireRobotics.vue'),
+    },
     {
       path: '/profexp',
       name: 'professional_experience',
@@ -78,6 +83,11 @@ export const terminalPathHierarchy =
           {
             path: "/projects/atxpsu",
             name: "atx_psu",
+            children: []
+          },
+          {
+            path: "/projects/tfr",
+            name: "trickfire_robotics",
             children: []
           }
           

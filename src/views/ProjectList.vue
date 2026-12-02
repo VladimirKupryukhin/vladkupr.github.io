@@ -40,13 +40,12 @@ const projects: Project[] = [
     {
         title: "Robotics Projects",
         category: "ROBOTICS",
-        year: "2023",
-        image: "/images/robotics.jpg",
-        description: "Hardware and software development for robotics."
+        year: "2021-2025",
+        image: "/images/trickfirerobot.jpg",
+        description: "Hardware and software development for robotics.",
+        route: "/projects/tfr"
     }
 ];
-
-
 </script>
 
 <template>
@@ -58,24 +57,28 @@ const projects: Project[] = [
         :key="project.title"
         :to="project.route || '#'"
         class="project">
-        <div class="project-image">
-        <img :src="project.image" :alt="project.title" />
-        </div>
-        
-        <div class="project-info">
-        <div class="project-heading">
-            <span class="project-title">{{ project.title }}</span>
-            <span class="project-year">{{ project.year }}</span>
-        </div>
 
-        <div class="project-description">
-            {{ project.description }}
-        </div>
+        <AsciiBorder class="">
+            <div class="project-image">
+                <img :src="project.image" :alt="project.title" />
+            </div>
+            
+            <div class="project-info">
+                <div class="project-heading">
+                    <span class="project-title">{{ project.title }}</span>
+                    <span class="project-year">{{ project.year }}</span>
+                </div>
+    
+                <div class="project-description">
+                    {{ project.description }}
+                </div>
+    
+                <div class="project-category">
+                    [ {{ project.category }} ]
+                </div>
+            </div>
 
-        <div class="project-category">
-            [ {{ project.category }} ]
-        </div>
-        </div>
+        </AsciiBorder>
     </RouterLink>
     </div>
 </div>
@@ -88,6 +91,7 @@ width: 100%;
 font-family: monospace;
 color: white;
 }
+
 
 .page-heading {
 display: flex;
@@ -167,311 +171,3 @@ font-size: 0.8em;
 }
 }
 </style>
-
-
-
-<!--script lang="ts">
-
-</script>
-
-
-<template>
-    <div>
-        
-    </div>
-</template-->
-
-
-<!--script setup lang="ts">
-interface Milestone {
-  date: string;
-  title: string;
-  description: string;
-  color: string;
-}
-
-const milestones: Milestone[] = [
-  {
-    date: "Nov 2026",
-    title: "Started Handheld O-Scope Project",
-    description: "Personal electronics project.",
-    color: "orange"
-  },
-  {
-    date: "Aug 2026",
-    title: "Completed ATX PSU Project",
-    description: "Designed and built an ATX power supply.",
-    color: "cyan"
-  },
-  {
-    date: "Jun 2026",
-    title: "Started ATX PSU Project",
-    description: "Began designing a custom ATX power supply.",
-    color: "cyan"
-  },
-  {
-    date: "Mar 2025",
-    title: "Graduation!",
-    description: "Graduated with a Computer Engineering degree.",
-    color: "purple"
-  },
-  {
-    date: "Feb 2025",
-    title: "Completed TrickFire Motherboard",
-    description: "Finished the custom motherboard project.",
-    color: "cyan"
-  },
-  {
-    date: "Sep 2023",
-    title: "Became President",
-    description: "Became president of TrickFire Robotics.",
-    color: "green"
-  },
-  {
-    date: "Feb 2023",
-    title: "Became Software Lead",
-    description: "Started leading software development.",
-    color: "green"
-  },
-  {
-    date: "Sep 2021",
-    title: "Joined TrickFire Robotics",
-    description: "Joined the university robotics organization.",
-    color: "green"
-  }
-];
-</script>
-
-<template>
-  <div class="timeline">
-    <div
-      v-for="(item, index) in milestones"
-      :key="item.title"
-      class="milestone"
-    >
-      <div class="timeline-line">
-        <span :style="{ color: item.color }">●</span>
-        <span v-if="index !== milestones.length - 1">│</span>
-      </div>
-
-      <div class="milestone-content">
-        <span class="date">{{ item.date }}</span>
-        <span :style="{ color: item.color }">
-          {{ item.title }}
-        </span>
-        <p>{{ item.description }}</p>
-      </div>
-    </div>
-  </div>
-</template>
-
-<style scoped>
-.timeline {
-  font-family: monospace;
-  color: white;
-}
-
-.milestone {
-  display: flex;
-  gap: 12px;
-  min-height: 75px;
-}
-
-.timeline-line {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 14px;
-  flex-shrink: 0;
-  white-space: pre;
-}
-
-.timeline-line span:first-child {
-  font-size: 12px;
-}
-
-.timeline-line span:last-child {
-  color: gray;
-  flex: 1;
-}
-
-.milestone-content {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.date {
-  color: gray;
-  font-size: 0.85em;
-}
-
-.milestone-content p {
-  margin: 0 0 20px;
-  color: #ccc;
-}
-</style-->
-
-
-
-
-<!--script setup lang="ts">
-// import { ref } from "vue";
-// import GenericMarkdownRender from "../components/GenericMarkdownRender.vue";
-
-// const popupVisible = ref(false);
-// const popupDescription = ref("");
-
-// function handleTimelineClick(event: MouseEvent) {
-//     const target = event.target as HTMLElement;
-
-//     const timelineEvent = target.closest(".timeline-event") as HTMLElement | null;
-
-//     if (!timelineEvent) {
-//         console.log("No timeline event found");
-//         return;
-//     }
-
-//     console.log("Timeline event clicked:", timelineEvent);
-
-//     popupDescription.value =
-//         timelineEvent.dataset.description || timelineEvent.innerText;
-
-//     popupVisible.value = true;
-// }
-
-// function closePopup() {
-//     popupVisible.value = false;
-// }
-
-import { ref } from "vue";
-
-let anArray = ["hello", "world", "it", "is", "a", "nice", "day"]
-</script>
-
-<template>
-    <div class="sw-text grid-wrapper">
-    </div>
-</template>
-
-<style scoped>
-.grid-wrapper{
-    display: grid;
-    grid-gap: 10px;
-    border: 2px solid red;
-}
-
-
-</style-->
-
-
-<!--template>
-    <div class="container sw-text reactive-font" @click="handleTimelineClick">
-
-        <div class="left div-border">
-            <GenericMarkdownRender
-                markdownfilesource="/markdown/projects/left.md"
-                breaks="true"
-            />
-        </div>
-
-        <div class="middle div-border">
-            <GenericMarkdownRender
-                markdownfilesource="/markdown/projects/divider.md"
-                breaks="true"
-            />
-        </div>
-
-        <div class="right div-border">
-            <GenericMarkdownRender
-                markdownfilesource="/markdown/projects/right.md"
-                breaks="true"
-            />
-        </div>
-
-    </div>
-
-
-    <div v-if="popupVisible" class="popup-overlay" @click.self="closePopup">
-        <div class="popup">
-            <button class="popup-close" @click="closePopup">×</button>
-
-            <div class="popup-description">
-                {{ popupDescription }}
-            </div>
-        </div>
-    </div>
-</template-->
-
-<!--style scoped>
-.container {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    width: 100%;
-    min-width: 0;
-    align-items: stretch;
-    gap: 1rem;
-}
-
-.left {
-    min-width: 0;
-    overflow: hidden;
-    text-align: right;
-}
-
-.middle {
-    justify-self: center;
-    white-space: nowrap;
-}
-
-.right {
-    min-width: 0;
-    overflow: hidden;
-    text-align: left;
-}
-
-.reactive-font {
-    font-size: clamp(5px, 5vw, 20px);
-}
-
-/* Popup */
-.popup-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background: rgba(0, 0, 0, 0.7);
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    padding: 20px;
-}
-
-.popup {
-    position: relative;
-    background: #181818;
-    color: white;
-    border: 1px solid #777;
-    padding: 30px;
-    width: min(500px, 100%);
-    max-height: 80vh;
-    overflow-y: auto;
-}
-
-.popup-close {
-    position: absolute;
-    top: 5px;
-    right: 10px;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 28px;
-    cursor: pointer;
-}
-
-.popup-description {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-}
-</style-->

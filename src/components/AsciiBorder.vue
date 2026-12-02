@@ -91,14 +91,15 @@ onUnmounted(() => window.removeEventListener('resize', recalcBorder))
 
 <style scoped>
 .master-container {
-    display: inline-block;
-    width: fit-content;
-    height: fit-content;
+    /* display: inline-block; */
+    /* width: fit-content; */
+    /* height: fit-content; */
 }
 
 .side-middle-align{
     align-items: center;
 }
+
 
 .horizontal-div
 {

@@ -54,6 +54,12 @@ a,
   flex-direction: column;
 }
 
+.div-vertical-true-center{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .horizontal-div{
   display:flex;
   flex-direction: row;
