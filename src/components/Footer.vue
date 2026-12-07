@@ -11,7 +11,7 @@ const currentYear = new Date().getFullYear()
         </div>
 
         <div class="footer-content">
-            <span>vladimirkupryukhin@gmail.com</span>
+            <span>Thanks for stopping by</span>
             <a class="link-color" href="https://www.linkedin.com/in/vladimirkup/">https://www.linkedin.com/in/vladimirkup/</a>
         </div>
         <br/>

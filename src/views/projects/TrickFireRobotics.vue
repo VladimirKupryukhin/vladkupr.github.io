@@ -5,7 +5,18 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
 <template>
     <div class="sw-text">
-        Trickfire robotics experience
+        <GenericMarkdownRender markdownfilesource="/markdown/projects/trickfire/tfr1.md"/>
+        <AsciiBorder>
+            <img class="img-general" src="/images/tfrarm1.jpg"/>
+        </AsciiBorder>
+        <GenericMarkdownRender markdownfilesource="/markdown/projects/trickfire/tfr2.md"/>
+        <AsciiBorder>
+            <img class="img-general-small" src="/images/moteus1.png"/>
+        </AsciiBorder>
+                <AsciiBorder>
+            <img class="img-general-small" src="/images/tfrrover1.png"/>
+        </AsciiBorder>
+        <GenericMarkdownRender markdownfilesource="/markdown/projects/trickfire/tfr3.md"/>
     </div>
 
 </template>

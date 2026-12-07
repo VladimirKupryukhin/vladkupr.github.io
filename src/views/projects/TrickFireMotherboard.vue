@@ -21,7 +21,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
         <img class="img-general" src="/images/motherboard_motor_spin.gif"/>
       </AsciiBorder>
     </div>
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb2.md" breaks="false"/>
+    <!--GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb2.md" breaks="false"/-->
   </div>
 </template>
 
