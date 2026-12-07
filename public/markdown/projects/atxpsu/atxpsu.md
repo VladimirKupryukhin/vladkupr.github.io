@@ -1,6 +1,6 @@
 <br/>
 
-I have a single power supply that has a fixed 12V rail (that needs those car plugs) and variable 1V-20V rail <br/><br/>
+I have a single power supply that has a fixed 12V rail (that needs those car plugs) and a variable 1V-20V rail. <br/><br/>
 
 For most basic projects that is probably enough, but for more interesting projects you need multiple
 voltages levels. <br/><br/>

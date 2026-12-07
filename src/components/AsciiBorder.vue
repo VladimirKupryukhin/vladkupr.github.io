@@ -3,22 +3,27 @@ import { ref, onMounted, onUnmounted, nextTick, useTemplateRef } from 'vue'
 
 const slotWrapper = useTemplateRef<HTMLElement>('slotWrapper')
 
-const dashWidthPx = 11
-const pipeHeightPx = 19
-
 const topborderText = ref('')
 const heightBorderText = ref('')
 
-function recalcBorder(){
+function recalcBorder() {
+    if (!slotWrapper.value) return
+
+    // Get body font size
+    const bodyFontSize = parseFloat(
+        getComputedStyle(document.body).fontSize
+    )
+
+    // Calculate character dimensions relative to font size
+    const dashWidthPx = bodyFontSize * 0.54
+    const pipeHeightPx = bodyFontSize * 0.9
+
     const rect = slotWrapper.value.getBoundingClientRect()
 
-    var elementWidthPx = rect.width
-    var elementHeightPx = rect.height
-
-    const dashQuantity = Math.floor(elementWidthPx / dashWidthPx)
+    const dashQuantity = Math.floor(rect.width / dashWidthPx)
     topborderText.value = "+" + '-'.repeat(dashQuantity) + "+"
 
-    const pipeQuantity = Math.floor(elementHeightPx / pipeHeightPx)
+    const pipeQuantity = Math.floor(rect.height / pipeHeightPx)
     heightBorderText.value = '|\n'.repeat(pipeQuantity)
 }
 
@@ -27,7 +32,6 @@ onMounted(async () => {
 
     if (!slotWrapper.value) return
 
-    // Wait for all images inside the slot
     const images = Array.from(
         slotWrapper.value.querySelectorAll('img')
     )
@@ -36,28 +40,13 @@ onMounted(async () => {
         images.map(img => img.decode().catch(() => {}))
     )
 
-    // Wait for browser layout
-    await new Promise(resolve =>
-        requestAnimationFrame(resolve)
-    )
+    await new Promise(resolve => requestAnimationFrame(resolve))
 
-    const rect = slotWrapper.value.getBoundingClientRect()
-
-    var elementWidthPx = rect.width
-    var elementHeightPx = rect.height
-
-    const dashQuantity = Math.floor(elementWidthPx / dashWidthPx)
-    topborderText.value = "+" + '-'.repeat(dashQuantity) + "+"
-
-    const pipeQuantity = Math.floor(elementHeightPx / pipeHeightPx)
-    heightBorderText.value = '|\n'.repeat(pipeQuantity)
+    recalcBorder()
 })
 
 onMounted(() => window.addEventListener('resize', recalcBorder))
 onUnmounted(() => window.removeEventListener('resize', recalcBorder))
-
-
-
 </script>
 
 

@@ -1,9 +1,13 @@
-&nbsp;_<br/>
-/ \\<br/>
-&nbsp;| <br/>
-<span style="display: inline-block; padding-top: 10px;">Click on the folders!</span>
+<span style="display: inline-block; padding-top: 5px; font-size: 12px">
+    &nbsp;_<br/>
+    / \<br/>
+    &nbsp;| <br/>
+    <span >Click on the folders!</span>
+</span>
 
-## Hello, I am Vlad👋
+---
+
+### Hello, I am Vlad👋
 
 This is my humble static website where I share my projects, experiences, and thoughts.
 

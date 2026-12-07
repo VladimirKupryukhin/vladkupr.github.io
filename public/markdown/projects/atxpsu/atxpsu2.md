@@ -1,7 +1,7 @@
 
 <br/>
 
-Keep in mind that different colors might correlate to different things in different ATX supplies, but this arrangement should
+Keep in mind that different colors might correlate to different things in different ATX PSUs, but this arrangement should
 be standard. 
 
 ---
