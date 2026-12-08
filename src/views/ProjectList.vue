@@ -16,7 +16,7 @@ const projects: Project[] = [
         title: "Bench Power Supply from a Computer ATX PSU",
         category: "PERSONAL",
         year: "2026",
-        image: "/images/atxpsu.jpg",
+        image: "images/atxpsu.jpg",
         description: "A fun project using a leftover ATX PSU to act as an additional bench power supply",
         route: "/projects/atxpsu"
     },
@@ -32,7 +32,7 @@ const projects: Project[] = [
         title: "Crane Aerospace Capstone",
         category: "ELECTRONICS | PCB",
         year: "2024-2025",
-        image: "/images/craneaero_front.jpg",
+        image: "images/craneaero_front.jpg",
         description: "Capstone about air-burn-in certification feasbility",
         route: "/projects/craneaerospace"
     },
@@ -41,7 +41,7 @@ const projects: Project[] = [
         title: "Robotics Projects",
         category: "ROBOTICS",
         year: "2021-2025",
-        image: "/images/trickfirerobot.jpg",
+        image: "images/trickfirerobot.jpg",
         description: "Hardware and software development for robotics.",
         route: "/projects/tfr"
     }

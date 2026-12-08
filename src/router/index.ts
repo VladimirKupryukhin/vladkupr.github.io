@@ -71,7 +71,7 @@ export const terminalPathHierarchy =
         name: "projects",
         children: [
           {
-            path: "/projects/tfrmotherBoard",
+            path: "/projects/tfrmotherboard",
             name: "trickfire_motherboard",
             children: []
           },
