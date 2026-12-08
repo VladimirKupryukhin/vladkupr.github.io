@@ -6,4 +6,4 @@ TrickFire "motherboard". Combining my skills of electrical engineering and softw
 a full embedded system on a PCB that we made ourselves is super cool!<br/><br/>
 
 
-Check it out <a style="color: #42b6f5" href="/projects/tfrmotherboard">here!</a>
+Check it out <a style="color: #42b6f5" href="tfrmotherboard">here!</a>
